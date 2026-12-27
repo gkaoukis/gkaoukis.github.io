@@ -1,0 +1,92 @@
+/*******************************************************************************
+ * Site-specific customizations, loaded after the al_folio_core theme styles
+ ******************************************************************************/
+
+.navbar.navbar-light .navbar-nav .nav-item .nav-link,
+#light-toggle,
+#search-toggle {
+  font-size: 1.1rem;
+}
+
+// Smaller social icons at the bottom of the about page
+.social .contact-icons {
+  font-size: 3rem;
+  // Font Awesome 7 makes every icon 1.25em wide; keep the natural glyph width so
+  // the icons stay on one row on phones
+  --fa-width: auto;
+
+  a {
+    img {
+      width: 2.4rem;
+      height: 2.4rem;
+    }
+
+    svg {
+      width: 2.625rem;
+      height: 3rem;
+
+      image {
+        width: 2.625rem;
+        height: 2.625rem;
+      }
+    }
+  }
+}
+
+// Uppercase publication buttons (BIB, PDF, CODE)
+.publications .links a.btn {
+  text-transform: uppercase;
+}
+
+// BibTeX syntax highlighting - theme-aware colors
+.publications ol.bibliography li {
+  div.bibtex.hidden {
+    figure.highlight {
+      background-color: var(--global-code-bg-color);
+      border-radius: 6px;
+      margin: 0;
+
+      pre {
+        background-color: transparent;
+        color: var(--global-text-color);
+        margin: 0;
+
+        code {
+          background-color: transparent;
+
+          // BibTeX entry type (@article, @inproceedings, etc.)
+          .nc {
+            color: var(--global-theme-color);
+            font-weight: bold;
+          }
+
+          // Field names (author, title, year, etc.)
+          .na {
+            color: var(--global-text-color);
+          }
+
+          // String values
+          .s {
+            color: var(--global-theme-color);
+          }
+
+          // Braces and punctuation
+          .p {
+            color: var(--global-text-color-light);
+          }
+
+          // Numbers
+          .m,
+          .mi {
+            color: var(--global-theme-color);
+          }
+
+          // Entry key
+          .nv {
+            color: var(--global-theme-color);
+          }
+        }
+      }
+    }
+  }
+}

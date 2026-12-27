@@ -284,11 +284,11 @@ Want to learn more about Jekyll? Check out [this tutorial](https://www.taniarasc
 
 ## Installing and Deploying
 
-For installation and deployment details please refer to [INSTALL.md](INSTALL.md).
+For installation and deployment details please refer to [INSTALL.md](docs/INSTALL.md).
 
 ## Customizing
 
-For customization details please refer to [CUSTOMIZE.md](CUSTOMIZE.md).
+For customization details please refer to [CUSTOMIZE.md](docs/CUSTOMIZE.md).
 
 ## GitHub Copilot Agents
 
@@ -303,7 +303,7 @@ The **Customization Agent** helps you personalize your al-folio website by:
 - Explaining technical concepts in plain language (great for users without coding experience)
 - Assisting with common tasks like updating your CV, adding publications, creating blog posts, and customizing themes
 
-See [CUSTOMIZE.md § GitHub Copilot Customization Agent](CUSTOMIZE.md#github-copilot-customization-agent) for detailed usage instructions.
+See [CUSTOMIZE.md § GitHub Copilot Customization Agent](docs/CUSTOMIZE.md#github-copilot-customization-agent) for detailed usage instructions.
 
 ### Documentation Agent
 
@@ -314,7 +314,7 @@ The **Documentation Agent** maintains clear and up-to-date project documentation
 - Keeping documentation synchronized with the codebase
 - Following documentation best practices
 
-See [CONTRIBUTING.md § GitHub Copilot Agents](CONTRIBUTING.md#github-copilot-agents) for more information.
+See [CONTRIBUTING.md § GitHub Copilot Agents](docs/CONTRIBUTING.md#github-copilot-agents) for more information.
 
 > **Requirements:** Both agents require a [GitHub Copilot](https://github.com/features/copilot) subscription. For more information about GitHub Copilot and how to use agents, see the [GitHub Copilot documentation](https://docs.github.com/en/copilot).
 
@@ -479,11 +479,11 @@ We decided to keep `Axe` runs manual because fixing the issues are not straightf
 
 ## FAQ
 
-For frequently asked questions, please refer to [FAQ.md](FAQ.md).
+For frequently asked questions, please refer to [FAQ.md](docs/FAQ.md).
 
 ## Contributing
 
-Contributions to al-folio are very welcome! Before you get started, please take a look at [the guidelines](CONTRIBUTING.md).
+Contributions to al-folio are very welcome! Before you get started, please take a look at [the guidelines](docs/CONTRIBUTING.md).
 
 If you would like to improve documentation or fix a minor inconsistency or bug, please feel free to send a PR directly to `main`. For more complex issues/bugs or feature requests, please open an issue using the appropriate template.
 
